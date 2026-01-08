@@ -75,3 +75,35 @@ Le cœur du protocole est un schéma JSON-LD étendant `schema.org/ClaimReview` 
     "consensus_status": "valid_green"
   }
 }
+
+```
+
+### Intégration Navigateur
+
+L'implémentation repose sur l'API native **W3C Digital Credentials**, permettant une vérification côté client sans intermédiaire centralisé.
+
+---
+
+## 🛡️ Sécurité & Résilience
+
+* **Attaques Sybil :** Neutralisées par EigenTrust et l'exigence de Verifiable Credentials (VC) pour l'initialisation.
+* **Empoisonnement de Modèle :** Utilisation obligatoire de modèles d'embedding "Open Weights" audités et hachés.
+* **Détachement de Contexte :** Le hachage sémantique empêche de citer une phrase hors de son contexte vectoriel d'origine.
+
+---
+
+## 📚 Références Normatives
+
+Ce standard s'appuie sur :
+
+1. **ISO/IEC 22144 (C2PA)** - Provenance des médias.
+2. **W3C DIDs v1.0** - Identité Décentralisée.
+3. **EigenTrust Algorithm** - Gestion de réputation P2P.
+
+---
+
+*Proposition soumise par le Collectif Lichen dans le cadre de l'Initiative de Résilience Cognitive.*
+
+```
+
+```
